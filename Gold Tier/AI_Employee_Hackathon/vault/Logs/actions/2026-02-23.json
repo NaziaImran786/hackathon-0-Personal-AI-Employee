@@ -1,0 +1,34 @@
+{
+  "date": "2026-02-23",
+  "entries": [
+    {
+      "timestamp": "2026-02-23T06:51:30Z",
+      "correlation_id": "81768567-4cd9-413e-8729-5781992ceb51",
+      "actor": "gmail_watcher",
+      "action_type": "email_detected",
+      "target": "email-verify-your-student-status-for-the-google-ai-pro-p-20260223T065130.md",
+      "result": "dry_run",
+      "parameters": {
+        "message_id": "19a302d4f0350a1e",
+        "subject": "Verify your student status for the Google AI Pro plan trial",
+        "priority": "low",
+        "dry_run": true,
+        "dev_mode": true
+      }
+    },
+    {
+      "timestamp": "2026-02-23T07:01:32Z",
+      "correlation_id": "c2ceff3e-6ee2-4900-8769-02b78cfe9d56",
+      "actor": "email_mcp",
+      "action_type": "send_email",
+      "target": "n***@gmail.com",
+      "result": "success",
+      "parameters": {
+        "subject": "Hello from my AI Employee!",
+        "message_id": "19c894d869be4e50",
+        "thread_id": "19c894d869be4e50",
+        "approval_file": "EMAIL_send_test_manual.md"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv sync:*)",
+      "Bash(uv run pytest:*)",
+      "Bash(uv pip install:*)",
+      "Bash(uv run python -m pytest:*)",
+      "Bash(uv run python:*)",
+      "Bash(uv run ruff:*)",
+      "Bash($env:DRY_RUN=\"false\")",
+      "Bash($env:DEV_MODE=\"true\")",
+      "Bash($env:GMAIL_CREDENTIALS_PATH=\"config/credentials.json\")",
+      "Bash($env:GMAIL_TOKEN_PATH=\"config/token.json\")",
+      "Bash($env:GMAIL_CHECK_INTERVAL=\"120\")",
+      "Bash($env:GMAIL_KEYWORDS=\"urgent,invoice,payment,asap,help,deadline\")",
+      "Bash($env:LOG_LEVEL=\"INFO\")",
+      "Bash(DRY_RUN=false DEV_MODE=true GMAIL_CREDENTIALS_PATH=config/credentials.json GMAIL_TOKEN_PATH=config/token.json GMAIL_CHECK_INTERVAL=120 GMAIL_KEYWORDS=\"urgent,invoice,payment,asap,help,deadline\" LOG_LEVEL=INFO uv run python:*)"
+    ]
+  }
+}

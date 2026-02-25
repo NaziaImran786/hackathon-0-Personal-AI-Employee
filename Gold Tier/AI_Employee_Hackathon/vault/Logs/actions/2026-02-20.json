@@ -1,0 +1,113 @@
+{
+  "date": "2026-02-20",
+  "entries": [
+    {
+      "timestamp": "2026-02-20T17:43:43Z",
+      "correlation_id": "4079aa81-3972-4f37-bb62-ede24e8a4b26",
+      "actor": "odoo_watcher",
+      "action_type": "odoo_invoice_detected",
+      "target": "accounting-invoice-inv-2026-0001-20260220T174343.md",
+      "parameters": {
+        "odoo_id": 9001,
+        "subtype": "invoice",
+        "name": "INV/2026/0001",
+        "amount_residual": 3500.0,
+        "currency": "USD",
+        "priority": "high",
+        "dry_run": true,
+        "dev_mode": true
+      },
+      "result": "dry_run"
+    },
+    {
+      "timestamp": "2026-02-20T17:43:43Z",
+      "correlation_id": "6628a736-0cf6-4bf8-8216-99ae71998e0a",
+      "actor": "odoo_watcher",
+      "action_type": "odoo_expense_detected",
+      "target": "accounting-expense-travel-q1-conference-20260220T174343.md",
+      "parameters": {
+        "odoo_id": 9002,
+        "subtype": "expense",
+        "name": "Travel - Q1 Conference",
+        "amount_residual": 850.0,
+        "currency": "USD",
+        "priority": "medium",
+        "dry_run": true,
+        "dev_mode": true
+      },
+      "result": "dry_run"
+    },
+    {
+      "timestamp": "2026-02-20T17:57:45Z",
+      "correlation_id": "5398a6f8-6821-48d8-9ed0-607f49dc0446",
+      "actor": "odoo_watcher",
+      "action_type": "odoo_invoice_processed",
+      "target": "accounting-invoice-inv-2026-0001-20260220T175745.md",
+      "parameters": {
+        "odoo_id": 9001,
+        "subtype": "invoice",
+        "name": "INV/2026/0001",
+        "amount_residual": 3500.0,
+        "currency": "USD",
+        "priority": "high",
+        "dry_run": false,
+        "dev_mode": false
+      },
+      "result": "success"
+    },
+    {
+      "timestamp": "2026-02-20T17:57:45Z",
+      "correlation_id": "7291307f-1cf4-4d3c-a510-6ee708b11f6a",
+      "actor": "odoo_watcher",
+      "action_type": "odoo_expense_processed",
+      "target": "accounting-expense-travel-q1-conference-20260220T175745.md",
+      "parameters": {
+        "odoo_id": 9002,
+        "subtype": "expense",
+        "name": "Travel - Q1 Conference",
+        "amount_residual": 850.0,
+        "currency": "USD",
+        "priority": "medium",
+        "dry_run": false,
+        "dev_mode": false
+      },
+      "result": "success"
+    },
+    {
+      "timestamp": "2026-02-20T18:43:34Z",
+      "correlation_id": "d1894f4e-e88d-4e82-890a-dc7a446aaf10",
+      "actor": "odoo_watcher",
+      "action_type": "odoo_invoice_processed",
+      "target": "accounting-invoice-inv-2026-0001-20260220T184334.md",
+      "parameters": {
+        "odoo_id": 9001,
+        "subtype": "invoice",
+        "name": "INV/2026/0001",
+        "amount_residual": 3500.0,
+        "currency": "USD",
+        "priority": "high",
+        "dry_run": false,
+        "dev_mode": false
+      },
+      "result": "success"
+    },
+    {
+      "timestamp": "2026-02-20T18:43:34Z",
+      "correlation_id": "f399bbee-d504-4eee-9a4a-d63c54bacb3e",
+      "actor": "odoo_watcher",
+      "action_type": "odoo_expense_processed",
+      "target": "accounting-expense-travel-q1-conference-20260220T184334.md",
+      "parameters": {
+        "odoo_id": 9002,
+        "subtype": "expense",
+        "name": "Travel - Q1 Conference",
+        "amount_residual": 850.0,
+        "currency": "USD",
+        "priority": "medium",
+        "dry_run": false,
+        "dev_mode": false
+      },
+      "result": "success"
+    }
+  ]
+}

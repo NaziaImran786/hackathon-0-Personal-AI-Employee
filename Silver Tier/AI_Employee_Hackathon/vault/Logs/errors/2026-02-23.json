@@ -1,0 +1,83 @@
+{
+  "date": "2026-02-23",
+  "entries": [
+    {
+      "timestamp": "2026-02-23T07:40:04Z",
+      "correlation_id": "86901dcc-8bae-46e3-9905-7fb8683e73eb",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 1,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-23T07:45:05Z",
+      "correlation_id": "a3b79283-8bfb-4954-9a31-32dd1720aa25",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 2,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-23T07:50:05Z",
+      "correlation_id": "23b0f0ee-3bce-4335-a2aa-9317d7463b4c",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 3,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-23T07:55:05Z",
+      "correlation_id": "c010979b-8adc-4977-b232-3c163abf87e7",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 4,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-23T08:00:05Z",
+      "correlation_id": "72eabab0-55cb-4e75-bdd5-880dda30db7a",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 5,
+        "dev_mode": false
+      },
+      "result": "failure"
+    },
+    {
+      "timestamp": "2026-02-23T11:00:30Z",
+      "correlation_id": "7d2dfd5a-f6db-47d3-b61b-443e5a3703a4",
+      "actor": "linkedin_watcher",
+      "action_type": "error",
+      "target": "linkedin",
+      "error": "scan_failed",
+      "details": {
+        "consecutive_errors": 6,
+        "dev_mode": false
+      },
+      "result": "failure"
+    }
+  ]
+}

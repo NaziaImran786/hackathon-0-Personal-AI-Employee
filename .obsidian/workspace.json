@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "c06728ecb42ce13f",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f30975a07c3ecef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b9f6f80f859d595",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ef40912164e4eea1",
+    "type": "split",
+    "children": [
+      {
+        "id": "e43bebec499040c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1676df81d575680b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f5b33c244a4f4f34",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "48444926fb592d7d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 295.5
+  },
+  "right": {
+    "id": "8fe7ee70a8ebacb7",
+    "type": "split",
+    "children": [
+      {
+        "id": "ed64147f01a22c75",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20d6bd5b503a3d0d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Gold Tier/AI_Employee_Hackathon/vault/Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "7cd6dda583e8ed68",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Gold Tier/AI_Employee_Hackathon/vault/Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "d2df9fb8064a0754",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b5c9e841f9ee4456",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6a20d914b0871ae9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Gold Tier/AI_Employee_Hackathon/vault/Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "6b9f6f80f859d595",
+  "lastOpenFiles": [
+    "Silver Tier/AI_Employee_Hackathon/vault/Done/LINKEDIN_POST_test_20260213.md",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Cache/Cache_Data/f_0000cd",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Cache/Cache_Data/f_0000cc",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Cache/Cache_Data/f_0000cb",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Code Cache/js/index-dir/temp-index",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/BrowserMetrics-spare.pma",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Cache/Cache_Data/f_0000ca",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Code Cache/js/d2c7675b31a3acbb_0",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Cache/Cache_Data/f_0000c9",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/Cache/Cache_Data/f_0000c8",
+    "Silver Tier/AI_Employee_Hackathon/config/linkedin_session/Default/1be21552-9ae6-4d54-84af-3c412e2296ae.tmp",
+    "Silver Tier/AI_Employee_Hackathon/vault/Logs/debug_poster_screenshot.png",
+    "Silver Tier/AI_Employee_Hackathon/vault/Approved/LINKEDIN_POST_test_20260213.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Dashboard.md",
+    "README.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Needs_Action/LINKEDIN_linkedin_20260212T205324.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Done/LINKEDIN_POST_test_20260213.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Done/EMAIL_send_test_manual.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Briefings/gold-tier-completion.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Briefings/silver-tier-completion.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Briefings/bronze-tier-completion.md",
+    "Silver Tier/AI_Employee_Hackathon/vault/Briefings/bronze-tier-completion.md",
+    "Silver Tier/AI_Employee_Hackathon/vault/Needs_Action/email-hiiiii-20260209T214012.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Company_Handbook.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Business_Goals.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Pending_Approval/social-plan-gold-tier-hackathon-milestone-20260220T184424.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Needs_Action/accounting-expense-travel-q1-conference-20260220T184334.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Inbox/q1-2026-results-announcement.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Inbox/social-update-test.md",
+    "Silver Tier/AI_Employee_Hackathon/vault/Approved/EMAIL_send_test_manual.md",
+    "Bronze Tier/AI_Employee_Hackathon/README.md",
+    "Silver Tier/AI_Employee_Hackathon/vault/Dashboard.md",
+    "Gold Tier/AI_Employee_Hackathon/history/prompts/general/014-send-approved-email-hitl-execution.general.prompt.md",
+    "Gold Tier/AI_Employee_Hackathon/vault/Approved/EMAIL_send_test_manual.md",
+    "Gold Tier/AI_Employee_Hackathon/history/prompts/general/013-silver-gold-tier-completion-reports.general.prompt.md",
+    "Silver Tier/AI_Employee_Hackathon/vault/Plans/plan-test-approval-workflow-20250204T170500.md",
+    "Untitled.canvas"
+  ]
+}
